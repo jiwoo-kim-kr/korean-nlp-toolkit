@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+regex>=2021.8.3
+
+# Korean NLP libraries
+konlpy>=0.6.0
+mecab-python3>=1.0.0
+hgtk>=0.2.0
+
+# Text processing
+jieba>=0.42.1
+soynlp>=0.1.0
+
+# Machine learning (optional)
+scikit-learn>=1.0.0
+torch>=1.9.0
+transformers>=4.11.0
+
+# Development dependencies
+pytest>=6.2.0
+black>=21.7.0
+flake8>=3.9.0
